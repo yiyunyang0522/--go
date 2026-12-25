@@ -1,6 +1,20 @@
 {
-  "generated_at": "2026-12-24T06:53:20.800397",
+  "generated_at": "2026-12-25T07:11:34.683587",
   "lookback_days": 180,
   "new": [],
-  "all": []
+  "all": [
+    {
+      "source": "36KR",
+      "category": "新闻",
+      "date": "2026-12-25",
+      "title": "详解地平线：最大的中国自动驾驶公司，去年营收 16 亿-36氪",
+      "url": "https://www.36kr.com/p/2724329789772550",
+      "summary": "地平线成立于 2015 年，根据招股书信息，其对自己的描述是「乘用车高级辅助驾驶（ADAS）和高阶自动驾驶（AD）解决方案供应商 …",
+      "importance": 5,
+      "tags": [
+        "earnings"
+      ],
+      "source_score": 5
+    }
+  ]
 }
